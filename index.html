@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinetic Polariscope</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">2D STRATEGY • G0624</p>
+        <h1>Kinetic Polariscope</h1>
+      </div>
+      <div class="top-actions">
+        <button id="soundBtn" class="small-btn">Sound: Off</button>
+        <button id="restartBtn" class="small-btn">Restart</button>
+      </div>
+    </header>
+
+    <section class="hud">
+      <div class="stat"><span>LEVEL</span><strong id="levelText">1 / 2</strong></div>
+      <div class="stat"><span>STRESS FOUND</span><strong id="stressText">0 / 3</strong></div>
+      <div class="stat"><span>WATER</span><strong id="waterText">0%</strong></div>
+      <div class="stat"><span>TIME</span><strong id="timeText">00:00</strong></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <p class="eyebrow">BRIDGE INSPECTION PROTOCOL</p>
+          <h2 id="overlayTitle">Find the hidden stress lines</h2>
+          <p id="overlayText">
+            Rotate the cross-filters until the glowing stress marks appear.
+            Inspect every section before the water rises too high.
+          </p>
+          <button id="overlayBtn" class="primary-btn">Start Level 1</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="controls">
+      <div class="control-copy">
+        <h2>How to play</h2>
+        <p>
+          Rotate: A / D or arrow keys.
+          Inspect: Space or tap the bridge.
+        </p>
+        <p>
+          Use the side levers to reduce water.
+          Find all glowing stress lines.
+        </p>
+      </div>
+
+      <div class="control-buttons">
+        <button id="rotateLeft" class="control-btn">↶ Rotate</button>
+        <button id="inspectBtn" class="primary-btn">Inspect Bridge</button>
+        <button id="rotateRight" class="control-btn">Rotate ↷</button>
+      </div>
+    </section>
+
+    <footer>
+      <span id="statusText">Align the filters to reveal stress lines.</span>
+      <span id="windText">WIND: CALM</span>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
